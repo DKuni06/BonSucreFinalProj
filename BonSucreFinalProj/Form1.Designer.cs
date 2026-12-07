@@ -1,0 +1,166 @@
+﻿namespace BonSucreFinalProj
+{
+    partial class FrmBonSucre
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            grpBxAddReview = new GroupBox();
+            lblCstmr = new Label();
+            lblDssrt = new Label();
+            lblReviewScore = new Label();
+            btnAddReview = new Button();
+            btnAddCstmr = new Button();
+            btnAddDssrt = new Button();
+            txtBxReviewScore = new TextBox();
+            cmbBxCstmr = new ComboBox();
+            cmbBxDssrt = new ComboBox();
+            grpBxAddReview.SuspendLayout();
+            SuspendLayout();
+            // 
+            // grpBxAddReview
+            // 
+            grpBxAddReview.Controls.Add(cmbBxDssrt);
+            grpBxAddReview.Controls.Add(cmbBxCstmr);
+            grpBxAddReview.Controls.Add(txtBxReviewScore);
+            grpBxAddReview.Controls.Add(btnAddReview);
+            grpBxAddReview.Controls.Add(lblReviewScore);
+            grpBxAddReview.Controls.Add(lblDssrt);
+            grpBxAddReview.Controls.Add(lblCstmr);
+            grpBxAddReview.Location = new Point(44, 36);
+            grpBxAddReview.Name = "grpBxAddReview";
+            grpBxAddReview.Size = new Size(289, 311);
+            grpBxAddReview.TabIndex = 0;
+            grpBxAddReview.TabStop = false;
+            grpBxAddReview.Text = "Add Review";
+            grpBxAddReview.Enter += grpBxAddReview_Enter;
+            // 
+            // lblCstmr
+            // 
+            lblCstmr.AutoSize = true;
+            lblCstmr.Location = new Point(46, 64);
+            lblCstmr.Name = "lblCstmr";
+            lblCstmr.Size = new Size(59, 15);
+            lblCstmr.TabIndex = 0;
+            lblCstmr.Text = "Customer";
+            // 
+            // lblDssrt
+            // 
+            lblDssrt.AutoSize = true;
+            lblDssrt.Location = new Point(60, 131);
+            lblDssrt.Name = "lblDssrt";
+            lblDssrt.Size = new Size(45, 15);
+            lblDssrt.TabIndex = 1;
+            lblDssrt.Text = "Dessert";
+            // 
+            // lblReviewScore
+            // 
+            lblReviewScore.AutoSize = true;
+            lblReviewScore.Location = new Point(29, 195);
+            lblReviewScore.Name = "lblReviewScore";
+            lblReviewScore.Size = new Size(76, 15);
+            lblReviewScore.TabIndex = 2;
+            lblReviewScore.Text = "Review Score";
+            // 
+            // btnAddReview
+            // 
+            btnAddReview.Location = new Point(79, 247);
+            btnAddReview.Name = "btnAddReview";
+            btnAddReview.Size = new Size(125, 43);
+            btnAddReview.TabIndex = 3;
+            btnAddReview.Text = "Add Review";
+            btnAddReview.UseVisualStyleBackColor = true;
+            // 
+            // btnAddCstmr
+            // 
+            btnAddCstmr.Location = new Point(359, 98);
+            btnAddCstmr.Name = "btnAddCstmr";
+            btnAddCstmr.Size = new Size(126, 67);
+            btnAddCstmr.TabIndex = 1;
+            btnAddCstmr.Text = "Add Customer";
+            btnAddCstmr.UseVisualStyleBackColor = true;
+            // 
+            // btnAddDssrt
+            // 
+            btnAddDssrt.Location = new Point(359, 217);
+            btnAddDssrt.Name = "btnAddDssrt";
+            btnAddDssrt.Size = new Size(126, 67);
+            btnAddDssrt.TabIndex = 2;
+            btnAddDssrt.Text = "Add Dessert";
+            btnAddDssrt.UseVisualStyleBackColor = true;
+            // 
+            // txtBxReviewScore
+            // 
+            txtBxReviewScore.Location = new Point(132, 191);
+            txtBxReviewScore.Name = "txtBxReviewScore";
+            txtBxReviewScore.Size = new Size(121, 23);
+            txtBxReviewScore.TabIndex = 4;
+            // 
+            // cmbBxCstmr
+            // 
+            cmbBxCstmr.FormattingEnabled = true;
+            cmbBxCstmr.Location = new Point(132, 60);
+            cmbBxCstmr.Name = "cmbBxCstmr";
+            cmbBxCstmr.Size = new Size(121, 23);
+            cmbBxCstmr.TabIndex = 5;
+            // 
+            // cmbBxDssrt
+            // 
+            cmbBxDssrt.FormattingEnabled = true;
+            cmbBxDssrt.Location = new Point(132, 127);
+            cmbBxDssrt.Name = "cmbBxDssrt";
+            cmbBxDssrt.Size = new Size(121, 23);
+            cmbBxDssrt.TabIndex = 6;
+            // 
+            // FrmBonSucre
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(509, 382);
+            Controls.Add(btnAddDssrt);
+            Controls.Add(btnAddCstmr);
+            Controls.Add(grpBxAddReview);
+            Name = "FrmBonSucre";
+            Text = "Bon Sucre";
+            grpBxAddReview.ResumeLayout(false);
+            grpBxAddReview.PerformLayout();
+            ResumeLayout(false);
+        }
+
+        #endregion
+
+        private GroupBox grpBxAddReview;
+        private ComboBox cmbBxDssrt;
+        private ComboBox cmbBxCstmr;
+        private TextBox txtBxReviewScore;
+        private Button btnAddReview;
+        private Label lblReviewScore;
+        private Label lblDssrt;
+        private Label lblCstmr;
+        private Button btnAddCstmr;
+        private Button btnAddDssrt;
+    }
+}
