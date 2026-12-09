@@ -20,9 +20,11 @@ namespace BonSucreFinalProj
         {
             List<Customer> customers = CustomerDB.GetAllCustomers();
             List<Dessert> desserts = DessertDB.GetAllDesserts();
+            // customer combo box
             cmbBxCstmr.DataSource = customers;
             cmbBxCstmr.DisplayMember = "Name";
             cmbBxCstmr.ValueMember = "CustomerID";
+            // Dessert combo box
             cmbBxDssrt.DataSource = desserts;
             cmbBxDssrt.DisplayMember = "Name";
             cmbBxDssrt.ValueMember = "DessertID";
@@ -33,16 +35,19 @@ namespace BonSucreFinalProj
         {
             CreateCstmrForm cstmrForm = new CreateCstmrForm();
             cstmrForm.ShowDialog();
+            LoadData();
         }
 
         private void btnAddDssrt_Click(object sender, EventArgs e)
         {
             CreateDssrtForm dssrtForm = new CreateDssrtForm();
             dssrtForm.ShowDialog();
+            LoadData();
         }
 
         private void btnAddReview_Click(object sender, EventArgs e)
-        {
+        {  
+
             Review rvw = new Review();
             if (Convert.ToSByte(txtBxReviewScore.Text) >=1 && Convert.ToSByte(txtBxReviewScore.Text) <=5)
             {
