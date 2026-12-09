@@ -135,6 +135,7 @@
             btnAddDssrt.TabIndex = 2;
             btnAddDssrt.Text = "Add Dessert";
             btnAddDssrt.UseVisualStyleBackColor = true;
+            btnAddDssrt.Click += btnAddDssrt_Click;
             // 
             // FrmBonSucre
             // 
