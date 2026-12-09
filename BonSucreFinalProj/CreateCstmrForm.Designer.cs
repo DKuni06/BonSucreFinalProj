@@ -80,7 +80,7 @@
             // 
             // btnCreateCstmr
             // 
-            btnCreateCstmr.Location = new Point(107, 190);
+            btnCreateCstmr.Location = new Point(117, 190);
             btnCreateCstmr.Name = "btnCreateCstmr";
             btnCreateCstmr.Size = new Size(122, 56);
             btnCreateCstmr.TabIndex = 6;

@@ -29,15 +29,15 @@
         private void InitializeComponent()
         {
             grpBxAddReview = new GroupBox();
-            lblCstmr = new Label();
-            lblDssrt = new Label();
-            lblReviewScore = new Label();
-            btnAddReview = new Button();
-            btnAddCstmr = new Button();
-            btnAddDssrt = new Button();
-            txtBxReviewScore = new TextBox();
-            cmbBxCstmr = new ComboBox();
             cmbBxDssrt = new ComboBox();
+            cmbBxCstmr = new ComboBox();
+            txtBxReviewScore = new TextBox();
+            btnAddReview = new Button();
+            lblReviewScore = new Label();
+            lblDssrt = new Label();
+            lblCstmr = new Label();
+            btnAddCstmrForm = new Button();
+            btnAddDssrt = new Button();
             grpBxAddReview.SuspendLayout();
             SuspendLayout();
             // 
@@ -58,32 +58,28 @@
             grpBxAddReview.Text = "Add Review";
             grpBxAddReview.Enter += grpBxAddReview_Enter;
             // 
-            // lblCstmr
+            // cmbBxDssrt
             // 
-            lblCstmr.AutoSize = true;
-            lblCstmr.Location = new Point(46, 64);
-            lblCstmr.Name = "lblCstmr";
-            lblCstmr.Size = new Size(59, 15);
-            lblCstmr.TabIndex = 0;
-            lblCstmr.Text = "Customer";
+            cmbBxDssrt.FormattingEnabled = true;
+            cmbBxDssrt.Location = new Point(132, 127);
+            cmbBxDssrt.Name = "cmbBxDssrt";
+            cmbBxDssrt.Size = new Size(121, 23);
+            cmbBxDssrt.TabIndex = 6;
             // 
-            // lblDssrt
+            // cmbBxCstmr
             // 
-            lblDssrt.AutoSize = true;
-            lblDssrt.Location = new Point(60, 131);
-            lblDssrt.Name = "lblDssrt";
-            lblDssrt.Size = new Size(45, 15);
-            lblDssrt.TabIndex = 1;
-            lblDssrt.Text = "Dessert";
+            cmbBxCstmr.FormattingEnabled = true;
+            cmbBxCstmr.Location = new Point(132, 60);
+            cmbBxCstmr.Name = "cmbBxCstmr";
+            cmbBxCstmr.Size = new Size(121, 23);
+            cmbBxCstmr.TabIndex = 5;
             // 
-            // lblReviewScore
+            // txtBxReviewScore
             // 
-            lblReviewScore.AutoSize = true;
-            lblReviewScore.Location = new Point(29, 195);
-            lblReviewScore.Name = "lblReviewScore";
-            lblReviewScore.Size = new Size(76, 15);
-            lblReviewScore.TabIndex = 2;
-            lblReviewScore.Text = "Review Score";
+            txtBxReviewScore.Location = new Point(132, 191);
+            txtBxReviewScore.Name = "txtBxReviewScore";
+            txtBxReviewScore.Size = new Size(121, 23);
+            txtBxReviewScore.TabIndex = 4;
             // 
             // btnAddReview
             // 
@@ -94,14 +90,42 @@
             btnAddReview.Text = "Add Review";
             btnAddReview.UseVisualStyleBackColor = true;
             // 
-            // btnAddCstmr
+            // lblReviewScore
             // 
-            btnAddCstmr.Location = new Point(359, 98);
-            btnAddCstmr.Name = "btnAddCstmr";
-            btnAddCstmr.Size = new Size(126, 67);
-            btnAddCstmr.TabIndex = 1;
-            btnAddCstmr.Text = "Add Customer";
-            btnAddCstmr.UseVisualStyleBackColor = true;
+            lblReviewScore.AutoSize = true;
+            lblReviewScore.Location = new Point(29, 195);
+            lblReviewScore.Name = "lblReviewScore";
+            lblReviewScore.Size = new Size(76, 15);
+            lblReviewScore.TabIndex = 2;
+            lblReviewScore.Text = "Review Score";
+            // 
+            // lblDssrt
+            // 
+            lblDssrt.AutoSize = true;
+            lblDssrt.Location = new Point(60, 131);
+            lblDssrt.Name = "lblDssrt";
+            lblDssrt.Size = new Size(45, 15);
+            lblDssrt.TabIndex = 1;
+            lblDssrt.Text = "Dessert";
+            // 
+            // lblCstmr
+            // 
+            lblCstmr.AutoSize = true;
+            lblCstmr.Location = new Point(46, 64);
+            lblCstmr.Name = "lblCstmr";
+            lblCstmr.Size = new Size(59, 15);
+            lblCstmr.TabIndex = 0;
+            lblCstmr.Text = "Customer";
+            // 
+            // btnAddCstmrForm
+            // 
+            btnAddCstmrForm.Location = new Point(359, 98);
+            btnAddCstmrForm.Name = "btnAddCstmrForm";
+            btnAddCstmrForm.Size = new Size(126, 67);
+            btnAddCstmrForm.TabIndex = 1;
+            btnAddCstmrForm.Text = "Add Customer";
+            btnAddCstmrForm.UseVisualStyleBackColor = true;
+            btnAddCstmrForm.Click += btnAddCstmrForm_Click;
             // 
             // btnAddDssrt
             // 
@@ -112,36 +136,13 @@
             btnAddDssrt.Text = "Add Dessert";
             btnAddDssrt.UseVisualStyleBackColor = true;
             // 
-            // txtBxReviewScore
-            // 
-            txtBxReviewScore.Location = new Point(132, 191);
-            txtBxReviewScore.Name = "txtBxReviewScore";
-            txtBxReviewScore.Size = new Size(121, 23);
-            txtBxReviewScore.TabIndex = 4;
-            // 
-            // cmbBxCstmr
-            // 
-            cmbBxCstmr.FormattingEnabled = true;
-            cmbBxCstmr.Location = new Point(132, 60);
-            cmbBxCstmr.Name = "cmbBxCstmr";
-            cmbBxCstmr.Size = new Size(121, 23);
-            cmbBxCstmr.TabIndex = 5;
-            // 
-            // cmbBxDssrt
-            // 
-            cmbBxDssrt.FormattingEnabled = true;
-            cmbBxDssrt.Location = new Point(132, 127);
-            cmbBxDssrt.Name = "cmbBxDssrt";
-            cmbBxDssrt.Size = new Size(121, 23);
-            cmbBxDssrt.TabIndex = 6;
-            // 
             // FrmBonSucre
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(509, 382);
             Controls.Add(btnAddDssrt);
-            Controls.Add(btnAddCstmr);
+            Controls.Add(btnAddCstmrForm);
             Controls.Add(grpBxAddReview);
             Name = "FrmBonSucre";
             Text = "Bon Sucre";
@@ -160,7 +161,7 @@
         private Label lblReviewScore;
         private Label lblDssrt;
         private Label lblCstmr;
-        private Button btnAddCstmr;
+        private Button btnAddCstmrForm;
         private Button btnAddDssrt;
     }
 }

@@ -18,10 +18,9 @@ namespace BonSucreFinalProj
             
             SqlCommand insCustomer = new SqlCommand();
             insCustomer.Connection = con;
-            insCustomer.CommandText = "INSERT INTO Customers(CustomerId, Name, Email, DateOfBirth)" +
-                "VALUES (@customerId, @name, @email, @dateOfBirth)";
+            insCustomer.CommandText = "INSERT INTO Customers(Name, Email, DateOfBirth)" +
+                "VALUES (@name, @email, @dateOfBirth)";
 
-            insCustomer.Parameters.AddWithValue("@customerId", cstmr.CustomerID);
             insCustomer.Parameters.AddWithValue("@name", cstmr.Name);
             insCustomer.Parameters.AddWithValue("@email", cstmr.Email);
             insCustomer.Parameters.AddWithValue("@dateOfBirth", cstmr.DateOfBirth);

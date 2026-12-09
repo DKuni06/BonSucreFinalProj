@@ -13,5 +13,11 @@ namespace BonSucreFinalProj
         {
 
         }
+
+        private void btnAddCstmrForm_Click(object sender, EventArgs e)
+        {
+            CreateCstmrForm cstmrForm = new CreateCstmrForm();
+            cstmrForm.ShowDialog();
+        }
     }
 }

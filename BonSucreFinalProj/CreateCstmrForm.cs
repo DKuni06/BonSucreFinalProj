@@ -23,6 +23,10 @@ namespace BonSucreFinalProj
             Cust.Name = txtCstmrName.Text;
             Cust.Email = txtCstmrEmail.Text;
             Cust.DateOfBirth = dtpCstmrDOB.Value;
+
+            CustomerDB.AddCustomer(Cust);
+            MessageBox.Show("Successfully added customer!");
+            Close();
         }
     }
 }
