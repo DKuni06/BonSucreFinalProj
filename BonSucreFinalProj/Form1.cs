@@ -1,3 +1,5 @@
+using Microsoft.Data.SqlClient;
+
 namespace BonSucreFinalProj
 {
     public partial class FrmBonSucre : Form
