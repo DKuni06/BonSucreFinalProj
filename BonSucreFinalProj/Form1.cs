@@ -49,7 +49,12 @@ namespace BonSucreFinalProj
         {  
 
             Review rvw = new Review();
-            if (Convert.ToSByte(txtBxReviewScore.Text) >=1 && Convert.ToSByte(txtBxReviewScore.Text) <=5)
+            if (string.IsNullOrEmpty(txtBxReviewScore.Text) || !int.TryParse(txtBxReviewScore.Text, out int score))
+            {
+                MessageBox.Show("Please enter a score between 1 and 5.");
+                return;
+            }
+            else if (Convert.ToSByte(txtBxReviewScore.Text) >=1 && Convert.ToSByte(txtBxReviewScore.Text) <=5)
             {
                 rvw.Score = Convert.ToInt32(txtBxReviewScore.Text);
             }
