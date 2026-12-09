@@ -7,6 +7,10 @@ namespace BonSucreFinalProj
 {
     public class DessertDB
     {
+        /// <summary>
+        /// Adds a Dessert to the database
+        /// </summary>
+        /// <param name="dssrt">the name of the dessert</param>
         public static void AddDessert(Dessert dssrt)
         {
             SqlConnection con =
@@ -26,11 +30,34 @@ namespace BonSucreFinalProj
             insDessert.ExecuteNonQuery();
             con.Close();
         }
-
+        /// <summary>
+        /// Grabs all data from the desserts table. Used to populate the desserts comboBox in main form
+        /// </summary>
+        /// <returns>Returns a list of all Dessert data</returns>
         public static List<Dessert> GetAllDesserts()
         {
-            // Code to retrieve all desserts from the database
-            return new List<Dessert>();
+            SqlConnection con =
+                new SqlConnection("Data Source=localhost;Initial Catalog=BonSucre;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False;Command Timeout=30");
+
+            SqlCommand insDessert = new SqlCommand();
+            insDessert.Connection = con;
+            insDessert.CommandText = "SELECT * FROM Desserts";
+
+            con.Open();
+            SqlDataReader reader = insDessert.ExecuteReader();
+            List<Dessert> desserts = new List<Dessert>();
+            while (reader.Read())
+            {
+                Dessert dssrt = new Dessert();
+                dssrt.DessertID = Convert.ToInt32(reader["DessertId"]);
+                dssrt.Name = reader["Name"].ToString();
+                dssrt.Price = Convert.ToDouble(reader["Price"]);
+                dssrt.Category = reader["Category"].ToString();
+                desserts.Add(dssrt);
+            }
+            reader.Close();
+            con.Close();
+            return desserts;
         }
     }
 }

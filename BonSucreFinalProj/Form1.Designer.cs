@@ -89,6 +89,7 @@
             btnAddReview.TabIndex = 3;
             btnAddReview.Text = "Add Review";
             btnAddReview.UseVisualStyleBackColor = true;
+            btnAddReview.Click += btnAddReview_Click;
             // 
             // lblReviewScore
             // 
