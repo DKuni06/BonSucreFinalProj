@@ -120,7 +120,7 @@
             // 
             // btnAddCstmrForm
             // 
-            btnAddCstmrForm.Location = new Point(359, 98);
+            btnAddCstmrForm.Location = new Point(359, 100);
             btnAddCstmrForm.Name = "btnAddCstmrForm";
             btnAddCstmrForm.Size = new Size(126, 67);
             btnAddCstmrForm.TabIndex = 1;
@@ -130,7 +130,7 @@
             // 
             // btnAddDssrt
             // 
-            btnAddDssrt.Location = new Point(359, 217);
+            btnAddDssrt.Location = new Point(359, 227);
             btnAddDssrt.Name = "btnAddDssrt";
             btnAddDssrt.Size = new Size(126, 67);
             btnAddDssrt.TabIndex = 2;

@@ -34,7 +34,7 @@
             lblDssrtCategory = new Label();
             txtDssrtName = new TextBox();
             txtDssrtPrice = new TextBox();
-            txtDssrtCategory = new TextBox();
+            cmbBxDssrtCategory = new ComboBox();
             SuspendLayout();
             // 
             // btnCreateDssrt
@@ -88,19 +88,20 @@
             txtDssrtPrice.Size = new Size(200, 23);
             txtDssrtPrice.TabIndex = 5;
             // 
-            // txtDssrtCategory
+            // cmbBxDssrtCategory
             // 
-            txtDssrtCategory.Location = new Point(108, 137);
-            txtDssrtCategory.Name = "txtDssrtCategory";
-            txtDssrtCategory.Size = new Size(200, 23);
-            txtDssrtCategory.TabIndex = 6;
+            cmbBxDssrtCategory.FormattingEnabled = true;
+            cmbBxDssrtCategory.Location = new Point(108, 138);
+            cmbBxDssrtCategory.Name = "cmbBxDssrtCategory";
+            cmbBxDssrtCategory.Size = new Size(200, 23);
+            cmbBxDssrtCategory.TabIndex = 6;
             // 
             // CreateDssrtForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(340, 268);
-            Controls.Add(txtDssrtCategory);
+            Controls.Add(cmbBxDssrtCategory);
             Controls.Add(txtDssrtPrice);
             Controls.Add(txtDssrtName);
             Controls.Add(lblDssrtCategory);
@@ -121,6 +122,6 @@
         private Label lblDssrtCategory;
         private TextBox txtDssrtName;
         private TextBox txtDssrtPrice;
-        private TextBox txtDssrtCategory;
+        private ComboBox cmbBxDssrtCategory;
     }
 }

@@ -52,6 +52,7 @@ namespace BonSucreFinalProj
             while (reader.Read())
             {
                 Dessert dssrt = new Dessert();
+                dssrt.DessertID = Convert.ToInt32(reader["DessertID"]);
                 dssrt.Name = reader["Name"].ToString();
                 dssrt.Price = Convert.ToDouble(reader["Price"]);
                 dssrt.Category = reader["Category"].ToString();
