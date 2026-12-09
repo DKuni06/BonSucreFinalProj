@@ -13,6 +13,7 @@ namespace BonSucreFinalProj
         /// <param name="dssrt">the name of the dessert</param>
         public static void AddDessert(Dessert dssrt)
         {
+            // Why is there an add dessert method? Requirements for project seem to have no reason for this method.
             SqlConnection con =
                 new SqlConnection("Data Source=localhost;Initial Catalog=BonSucre;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False;Command Timeout=30");
 
